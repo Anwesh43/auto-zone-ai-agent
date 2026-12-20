@@ -8,4 +8,4 @@ def searchAutozone(query : str):
 
 def getProductDetails(productId : str):
     print(f"Calling getProductDetails tool for {productId}")
-    return azs.getProductDetails(productId = productId)
+    return azs.getProductDetails(skuId = productId)
